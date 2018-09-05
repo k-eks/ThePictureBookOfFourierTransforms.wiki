@@ -1,3 +1,3 @@
 Welcome to the ThePictureBookOfFourierTransforms wiki!
 
-Here are [[ome Fourier transforms|Basic Shapes]]!
+Here are [[some Fourier transforms|Basic Shapes]]!
