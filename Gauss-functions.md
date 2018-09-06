@@ -2,4 +2,4 @@ This page provides examples of gaussian functions and their Fourier transforms. 
 
 | Gauss functions  | Fourier transforms |
 | ------------- | ------------- |
-| <img src="https://user-images.githubusercontent.com/12133169/45105957-c9185c00-b135-11e8-81f7-987592c82de8.png" width="85%" />  | <img src="https://user-images.githubusercontent.com/12133169/45106012-e51bfd80-b135-11e8-885a-6beaf4760ff2.png" width="85%" />  |
+| <a href="https://user-images.githubusercontent.com/12133169/45105957-c9185c00-b135-11e8-81f7-987592c82de8.png"><img src="https://user-images.githubusercontent.com/12133169/45105957-c9185c00-b135-11e8-81f7-987592c82de8.png" width="85%" /></a>  | <a href="https://user-images.githubusercontent.com/12133169/45106012-e51bfd80-b135-11e8-885a-6beaf4760ff2.png"><img src="https://user-images.githubusercontent.com/12133169/45106012-e51bfd80-b135-11e8-885a-6beaf4760ff2.png" width="85%" /></a>  |
