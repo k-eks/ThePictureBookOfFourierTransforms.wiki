@@ -8,4 +8,8 @@ Changes in the individual sigmas of the Gaussian function can be easily spotted 
 | <a href="https://user-images.githubusercontent.com/12133169/45105957-c9185c00-b135-11e8-81f7-987592c82de8.png"><img src="https://user-images.githubusercontent.com/12133169/45105957-c9185c00-b135-11e8-81f7-987592c82de8.png" width="85%" /></a>  | <a href="https://user-images.githubusercontent.com/12133169/45106012-e51bfd80-b135-11e8-885a-6beaf4760ff2.png"><img src="https://user-images.githubusercontent.com/12133169/45106012-e51bfd80-b135-11e8-885a-6beaf4760ff2.png" width="85%" /></a>  |
 
 # Translation of a 2D-Gaussian function
-The real part of the Fourier transform is invariant for translations.
+The real part of the Fourier transform is invariant regarding translations but the imaginary part (phase) is not. Note that the frequency of the phase information increases the further the Gaussian function is displaced from the origin. Furthermore, the direction of the stripes seen in the phase part is directly related to the direction of the displacement.
+
+| Gauss functions  | Fourier transforms |
+| ------------- | ------------- |
+| <a href="https://user-images.githubusercontent.com/12133169/45105957-c9185c00-b135-11e8-81f7-987592c82de8.png"><img src="https://user-images.githubusercontent.com/12133169/45158182-890fb280-b1e3-11e8-8e0f-6f71b6162b28.png" width="85%" /></a>  | <a href="https://user-images.githubusercontent.com/12133169/45106012-e51bfd80-b135-11e8-885a-6beaf4760ff2.png"><img src="https://user-images.githubusercontent.com/12133169/45158193-92991a80-b1e3-11e8-8a0d-ff43da0e6be1.png" width="85%" /></a>  |
