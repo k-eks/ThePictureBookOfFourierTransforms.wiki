@@ -1,4 +1,4 @@
-This page presents and explains the relationships of some regular polygons to their Fourier transforms.
+This page presents and explains the relationships of some regular polygons to their Fourier transforms. By clicking on a picture, an enlarged version is going to be displayed.
 
 | Triangle, rectangle and hexagon  | Fourier transforms |
 | ------------- | ------------- |
