@@ -1,4 +1,6 @@
-This page presents and explains the relationships of some regular polygons to their Fourier transforms. By clicking on a picture, an enlarged version is going to be displayed.
+This page presents and explains the relationships of some regular polygons to their Fourier transforms. By clicking on a picture, an enlarged version is going to be displayed. The image sequences show polygons with different numbers of vertices in different rotation. Each polygon is rotated by `360 / 4N` degrees (N being the number of vertices) with respect to the previous polygon. The corresponding Fourier transforms are therefore rotated by 
+
+Common to all Fourier transforms is that polygons with `N = even` have `N` arms and polygons with `N = odd` have `2N` arms. This is a consequence that all polygons with an even number of vertices are invariant against inversion and polygons with an odd number of vertices are not. However, the Fourier transform will always contain a center of inversion, which gives rise to [[Friedel's law|https://en.wikipedia.org/wiki/Friedel%27s_law]] in experimental diffraction techniques such as single-crystal X-ray diffraction. Each arm is perpendicular to at least on of the edges of its corresponding polygon.
 
 | Triangle, rectangle and hexagon  | Fourier transforms |
 | ------------- | ------------- |
