@@ -12,4 +12,4 @@ The real part of the Fourier transform is invariant regarding translations but t
 
 | Gauss functions  | Fourier transforms |
 | ------------- | ------------- |
-| <a href="https://user-images.githubusercontent.com/12133169/45105957-c9185c00-b135-11e8-81f7-987592c82de8.png"><img src="https://user-images.githubusercontent.com/12133169/45158182-890fb280-b1e3-11e8-8e0f-6f71b6162b28.png" width="85%" /></a>  | <a href="https://user-images.githubusercontent.com/12133169/45106012-e51bfd80-b135-11e8-885a-6beaf4760ff2.png"><img src="https://user-images.githubusercontent.com/12133169/45158193-92991a80-b1e3-11e8-8a0d-ff43da0e6be1.png" width="85%" /></a>  |
+| <a href="https://user-images.githubusercontent.com/12133169/45105957-c9185c00-b135-11e8-81f7-987592c82de8.png"><img src="https://user-images.githubusercontent.com/12133169/45105957-c9185c00-b135-11e8-81f7-987592c82de8.png" width="85%" /></a>  | <a href="https://user-images.githubusercontent.com/12133169/45106012-e51bfd80-b135-11e8-885a-6beaf4760ff2.png"><img src="https://user-images.githubusercontent.com/12133169/45106012-e51bfd80-b135-11e8-885a-6beaf4760ff2.png" width="85%" /></a>  |
